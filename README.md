@@ -4,7 +4,7 @@
 > **作者**：`blacklemi`（联系邮箱：`blacklemi@163.com`）  
 > **许可协议**：`CC BY-NC-SA 4.0`（须署名 · **禁止商业使用** · 相同方式共享）
 
-本仓库是《现代 AI 全景知识库》的官方配套可运行代码，包含 **12 个极简核心数值验证脚本**（纯 `NumPy`，每个 40~80 行，无封装黑盒）与 **5 个高清数学插图生成脚本**（`Matplotlib`）。
+本仓库是《现代 AI 全景知识库》的官方配套可运行代码，包含 **13 个极简核心数值验证脚本**（纯 `NumPy`，每个 40~120 行，无封装黑盒）与 **6 个高清数学插图生成脚本**（`Matplotlib`）。
 
 所有脚本的输出结果与知识库正文中的手算数字**逐位一致**，用于亲手改参数验证核心结论（例如：注释掉 `1/sqrt(d_k)` 看 Softmax 梯度瞬间衰减、验证 DeepSeek MLA 矩阵吸收误差 `< 1e-13`、对比 INT4 离群值分组量化等）。
 
@@ -19,7 +19,7 @@
 1. 检查本机 Python 版本（需 3.10+），如果缺少请提示或帮我安装；
 2. 在当前目录创建虚拟环境 .venv，并安装 requirements.txt 里的依赖（numpy、matplotlib）；
 3. 先运行 `python demos/01_self_attention_walkthrough.py` 把输出展示给我看；
-4. 再运行 `python run_all.py` 确认全部 12 个脚本都能正常通过；
+4. 再运行 `python run_all.py` 确认全部 13 个脚本都能正常通过；
 5. 最后告诉我怎么单独运行任意一个脚本、以及如果想重新生成数学插图该执行哪条命令。
 ```
 
@@ -55,13 +55,13 @@ python demos/01_self_attention_walkthrough.py
 python demos/06_kv_cache_mla_moe.py
 ```
 
-### 一键运行全部 12 个数值验证脚本
+### 一键运行全部 13 个数值验证脚本
 
 ```bash
 python run_all.py
 ```
 
-### 重新生成全部 21 张高清数学插图（输出至 `assets/`）
+### 重新生成全部 22 张高清数学插图（输出至 `assets/`）
 
 ```bash
 python figures/00_generate_history_fig.py
@@ -69,6 +69,7 @@ python figures/01_generate_attention_figs.py
 python figures/02_generate_ch1_ch2_figs.py
 python figures/03_generate_ch3_ch5_figs.py
 python figures/04_generate_ch6_figs.py
+python figures/05_generate_transformer_fig.py
 ```
 
 ---
@@ -79,6 +80,7 @@ python figures/04_generate_ch6_figs.py
 
 | 脚本 | 对应知识库章节 | 核心验证内容 |
 |---|---|---|
+| `00_transformer_block_walkthrough.py` | 02 · Transformer 整机全貌 | 纯 NumPy 2 层现代 Decoder-only 前向数据流、自回归接力与 8B 参数分布账单 |
 | `01_self_attention_walkthrough.py` | 02 · Self-Attention 全解 | `3×4` 单头手算、双头拆分、去掉 `1/√d_k` 后的 Softmax 梯度衰减实验 |
 | `02_tokenizer_and_embedding.py` | 01 · 分词与向量空间 | BPE 高频字节对合并演练、`国王 - 男人 + 女人 ≈ 女王` 余弦相似度 |
 | `03_backprop_walkthrough.py` | 01 · 损失函数与反向传播 | 2 参数网络 12 步前向 Loss → 链式法则求导 → 权重更新全过程 |
@@ -98,6 +100,7 @@ python figures/04_generate_ch6_figs.py
 - `02_generate_ch1_ch2_figs.py` — Embedding 几何、交叉熵与学习率、RoPE 旋转、Pre-LN 梯度、激活函数、KV Cache 与 MoE 对比
 - `03_generate_ch3_ch5_figs.py` — 工程收敛图、Scaling Law 与评测噪声、GRPO 优势、H100 Roofline、INT4 量化、Diffusion 去噪
 - `04_generate_ch6_figs.py` — 树模型与卷积响应、Q-Learning 与 MCTS UCB、GNN 与科学求解提速、VLA 与世界模型路线对比
+- `05_generate_transformer_fig.py` — 2017 原版双塔 vs 现代 Decoder-only 演进与整机端到端数据流总图
 
 ---
 
