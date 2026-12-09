@@ -1,0 +1,59 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 blacklemi <blacklemi@163.com>
+Project: 现代 AI 全景知识库 · 配套 Python 数值验证代码仓 (ai-kb-demos)
+Online Knowledge Base: https://blacklemi3.github.io/ai-kb/
+Repository: https://github.com/blacklemi3/ai-kb-demos
+
+================================================================================
+许可声明（中文摘要）
+================================================================================
+
+本仓库中的全部教学演示脚本（demos/）、插图生成脚本（figures/）及配套说明文档，
+均采用 知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）发布。
+
+允许：
+  - 个人学习、学术研究、非营利性内部分享与技术交流。
+
+必须遵守：
+  1. 署名（Attribution / BY）：
+     任何复制、引用、转载或二次修改，均须显著保留原作者信息：
+     作者：blacklemi (blacklemi@163.com)
+     来源：https://github.com/blacklemi3/ai-kb-demos 及 https://blacklemi3.github.io/ai-kb/
+
+  2. 禁止商业使用（NonCommercial / NC）：
+     未经作者书面授权，禁止将本仓库中的代码、生成图表或文档用于任何商业用途，
+     包括但不限于付费课程、付费训练营、付费专栏/知识星球打包售卖、商业教材出版、
+     或并入商业产品/服务。
+
+  3. 相同方式共享（ShareAlike / SA）：
+     基于本仓库代码与文档进行的非商业二次修改与衍生作品，须继续采用相同的
+     CC BY-NC-SA 4.0 许可协议分发。
+
+================================================================================
+License Summary (English)
+================================================================================
+
+This repository (including all educational Python walkthrough scripts, figure
+generation scripts, and documentation) is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+  - Attribution — You must give appropriate credit to the author:
+    blacklemi <blacklemi@163.com>, provide links to
+    https://github.com/blacklemi3/ai-kb-demos and
+    https://blacklemi3.github.io/ai-kb/, and indicate if changes were made.
+  - NonCommercial — You may NOT use the material for commercial purposes
+    (including paid courses, paid newsletters, commercial training, or
+    proprietary commercial products) without prior written permission from the author.
+  - ShareAlike — If you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license as the original.
+
+Full legal text:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+For commercial licensing inquiries, contact: blacklemi@163.com

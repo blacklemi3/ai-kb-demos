@@ -1,5 +1,9 @@
 # 现代 AI 全景知识库 · 配套 Python 数值验证代码仓
 
+> **在线阅读知识库**：https://blacklemi3.github.io/ai-kb/  
+> **作者**：`blacklemi`（联系邮箱：`blacklemi@163.com`）  
+> **许可协议**：`CC BY-NC-SA 4.0`（须署名 · **禁止商业使用** · 相同方式共享）
+
 本仓库是《现代 AI 全景知识库》的官方配套可运行代码，包含 **12 个极简核心数值验证脚本**（纯 `NumPy`，每个 40~80 行，无封装黑盒）与 **5 个高清数学插图生成脚本**（`Matplotlib`）。
 
 所有脚本的输出结果与知识库正文中的手算数字**逐位一致**，用于亲手改参数验证核心结论（例如：注释掉 `1/sqrt(d_k)` 看 Softmax 梯度瞬间衰减、验证 DeepSeek MLA 矩阵吸收误差 `< 1e-13`、对比 INT4 离群值分组量化等）。
@@ -102,3 +106,16 @@ python figures/04_generate_ch6_figs.py
 1. 在 `demos/01_self_attention_walkthrough.py` 中注释掉 `causal_mask`，观察未来词信息如何泄露；
 2. 在 `demos/04_rope_walkthrough.py` 中将 `base` 从 `10000` 改为 `1000000`，观察长距离频率变化；
 3. 在 `demos/08_roofline_quant_paged.py` 中把 `Batch` 从 `1` 逐步调大到 `256`，观察 H100 算力利用率如何从 `0.3%` 爬升到满载。
+
+
+---
+
+## 版权与许可协议
+
+**Copyright © 2026 blacklemi (`blacklemi@163.com`)**
+
+本仓库的全部教学代码、插图脚本与文档均采用 **[CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 协议开源，完整条款见根目录 [`LICENSE`](./LICENSE)：
+
+- **允许**：个人学习、非营利技术交流与团队内部分享；
+- **必须署名**：须保留原作者 `blacklemi (blacklemi@163.com)` 及仓库/知识库原始链接；
+- **禁止商用**：未经作者书面许可，禁止用于付费课程、付费专栏、商业训练营打包售卖或闭源商业产品。商业授权请联系 `blacklemi@163.com`。
